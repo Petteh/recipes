@@ -1,5 +1,7 @@
 # Pasta med kikerter (Pasta E Ceci)
+
 ## Ingredienser
+
 * 1 Løk
 * 1 Gulrot (~100 g)
 * 1 Stilk selleri
@@ -17,6 +19,7 @@
 * Salt og pepper til smak
 
 ## Instruksjoner
+
 1. Kutt løk og gulrot i små biter
 2. Fres i olivenolje i en stor kjele til vannet i grønnsakene er fordampet
 3. Ha i kikerter og la steke noen minutter. Ha i nok olje til at kikertene ikke svir seg. Knus halvparten av kikertene for en mer "kremete" gryte

@@ -1,5 +1,7 @@
 # Avokadosalat med bønner
+
 ## Ingredienser
+
 * 2 store avokadoer
 * 1 agurk
 * 1 medium rødløk
@@ -14,10 +16,12 @@
 * Salt og pepper til smak
 
 ## Server med
+
 * Brød / pasta
 * Fetaost
 
 ## Instruksjoner
+
 1. Kutt løk i strimler
 2. Kutt agurk, avokado og vannmelon i solide terninger
 3. Del cherrytomater i to

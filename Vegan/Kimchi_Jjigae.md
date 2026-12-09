@@ -1,29 +1,34 @@
 # Vegansk Kimchi-jjigae
 
 ## Ingredienser
+
 * 1 løk
 * 250 g kimchi
 * 500 ml grønnsaksbuljong
 * Nøytral olje
-* 250-300 g tofu  
+* 250-300 g tofu
 * 200-250 g fersk sopp
 
 ### Krydder-saus
-* 2 ts gochugaru (koreansk chilipulver)    
+
+* 2 ts gochugaru (koreansk chilipulver)
 * 1 SS gochujang (koreansk chilipaste)
 * 1 ts sukker
-* 1-2 SS soyasaus  
+* 1-2 SS soyasaus
 
 ### Tilsettes til slutt
+
 * 2 stilker vårløk
 * 1-2 ts sesamolje
 
 ### Serveres med
+
 * Ris
 * Sjøgress (koreansk: kim / japansk: nori)
 * Sesamfrø
 
 ## Instruksjoner
+
 1. Finhakk løk
 2. Kutt kimchi i bit-størrelse, ta av og spar væsken om mulig
 3. Kutt tofu i relativt flate, rektangulære stykker

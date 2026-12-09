@@ -1,11 +1,15 @@
 # Koreansk marinerte egg (mayak egg)
-Basert på: https://seonkyounglongest.com/mayak-eggs/
+
+Basert på: <https://seonkyounglongest.com/mayak-eggs/>
 
 ## Ingredienser
+
 ### Egg
+
 * 6 egg
 
 ### Marinade
+
 * 150 g vann
 * 150 g soyasaus
 * 50 g sirup
@@ -16,6 +20,7 @@ Basert på: https://seonkyounglongest.com/mayak-eggs/
 * 1 SS sesamfrø
 
 ## Instruksjoner
+
 1. Bløtkok egg (6-7 min)
 2. Skyll eggene i kaldt vann og skrell dem
 3. Bland sammen alle ingredienser for marinaden
@@ -26,4 +31,5 @@ Basert på: https://seonkyounglongest.com/mayak-eggs/
 8. Enjøy
 
 ## Holdbarhet
+
 * Varer 6-7 dager i kjøleskapet

@@ -1,7 +1,9 @@
 # Kimchi (ikke vegetarisk)
-Basert på: [https://www.maangchi.com/recipe/easy-kimchi]
+
+Basert på: <https://www.maangchi.com/recipe/easy-kimchi>
 
 ## Ingredienser
+
 Note: Alle grønnsaker veies etter skrelling
 
 ### Kål og salting
@@ -30,7 +32,7 @@ Note: Alle grønnsaker veies etter skrelling
 * 1/2 Vanlig løk (ca. 70g, finhakket eller kjørt i blender)
 
 
-## Framgangsmåte
+## Instruksjoner
 
 1. Forbered kålen: Skjær kålen i munnfullstore biter. Skyll kålen i kaldt vann, legg den i en stor bolle og dryss over saltet. Bland godt. La kålen saltes i ca. 1,5 til 2 timer. Vend om på kålen hver halvtime.
 2. Lag grøten: Bland vann og rismel i en kjele. Kok opp under stadig omrøring til det begynner å boble og massen blir gjennomsiktig og tykk. Rør inn sukkeret og la det koke i 1 minutt til. Sett til side og la den bli helt kald.
